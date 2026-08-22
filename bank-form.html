@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Registration Form</title>
+</head>
+<body>
+
+    <h1>Bank Account Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="address">Address:</label>
+            <br>
+            <textarea id="address" name="address" rows="4" cols="40"></textarea>
+            <br><br>
+
+            <label for="city">City:</label>
+            <input type="text" id="city" name="city">
+            <br><br>
+
+            <label for="state">State:</label>
+            <select id="state" name="state">
+                <option value="">Select State</option>
+                <option value="andhra-pradesh">Andhra Pradesh</option>
+                <option value="telangana">Telangana</option>
+                <option value="karnataka">Karnataka</option>
+                <option value="tamil-nadu">Tamil Nadu</option>
+                <option value="kerala">Kerala</option>
+                <option value="maharashtra">Maharashtra</option>
+            </select>
+            <br><br>
+
+            <label for="pincode">PIN Code:</label>
+            <input type="text" id="pincode" name="pincode">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Account Information</legend>
+
+            <label for="account">Account Type:</label>
+            <select id="account" name="account" required>
+                <option value="">Select Account Type</option>
+                <option value="savings">Savings Account</option>
+                <option value="current">Current Account</option>
+                <option value="salary">Salary Account</option>
+            </select>
+            <br><br>
+
+            <label for="occupation">Occupation:</label>
+            <input type="text" id="occupation" name="occupation">
+            <br><br>
+
+            <label for="income">Annual Income:</label>
+            <select id="income" name="income">
+                <option value="">Select Income Range</option>
+                <option value="below1">Below ₹1,00,000</option>
+                <option value="1to5">₹1,00,000 - ₹5,00,000</option>
+                <option value="5to10">₹5,00,000 - ₹10,00,000</option>
+                <option value="above10">Above ₹10,00,000</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Identity Information</legend>
+
+            <label for="idtype">ID Proof:</label>
+            <select id="idtype" name="idtype">
+                <option value="">Select ID Proof</option>
+                <option value="aadhaar">Aadhaar Card</option>
+                <option value="pan">PAN Card</option>
+                <option value="passport">Passport</option>
+                <option value="driving-license">Driving License</option>
+            </select>
+            <br><br>
+
+            <label for="idnumber">ID Number:</label>
+            <input type="text" id="idnumber" name="idnumber">
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">
+            I agree to the bank's terms and conditions.
+        </label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
